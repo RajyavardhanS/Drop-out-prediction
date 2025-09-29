@@ -71,11 +71,7 @@ export default function StudentRiskCard({ student, onScheduleSession }: StudentR
       <Button
         onClick={() => onScheduleSession(student.id)}
         disabled={student.riskLevel === "low"}
-        className={`w-full text-sm font-medium transition-colors ${
-          student.riskLevel === "low"
-            ? "opacity-50 cursor-not-allowed"
-            : `bg-${color}-600 text-white hover:bg-${color}-700`
-        }`}
+         className="w-full text-sm font-medium transition-colors bg-blue-600 text-white hover:bg-blue-700"
         data-testid={`schedule-counselling-${student.id}`}
       >
         {student.riskLevel === "low" ? "No Action Needed" : "Schedule Counselling"}

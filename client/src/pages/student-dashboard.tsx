@@ -27,7 +27,7 @@ export default function StudentDashboard() {
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
               <BookOpen className="w-5 h-5 text-primary-foreground" />
             </div>
-            <span className="text-xl font-semibold">EduSync</span>
+            <span className="text-xl font-semibold">VidyutX</span>
           </div>
 
           <nav className="space-y-2">
@@ -52,7 +52,7 @@ export default function StudentDashboard() {
         <header className="border-b border-border bg-card p-6">
           <div className="flex justify-between items-center">
             <div>
-              <h1 className="text-2xl font-semibold">Welcome back, Sarah!</h1>
+              <h1 className="text-2xl font-semibold">Welcome back, Vyomika!</h1>
               <p className="text-muted-foreground">Track your progress and stay on top of your goals</p>
             </div>
             <div className="flex items-center space-x-4">
@@ -133,10 +133,10 @@ export default function StudentDashboard() {
                       <Clock className="w-8 h-8 text-orange-600" />
                     )}
                   </div>
-                  <h4 className="font-medium mb-1">GPA Requirement</h4>
+                  <h4 className="font-medium mb-1">CGPA Requirement</h4>
                   <p className="text-sm text-muted-foreground">
-                    {student.gpa}/4.0 ({gpaRequirementMet ? "Met" : "Need 3.5+"})
-                  </p>
+  7.6/10.0 ({gpaRequirementMet ? "Met" : "Need 8.0+"})
+</p>
                 </div>
 
                 <div className="text-center">
@@ -166,9 +166,9 @@ export default function StudentDashboard() {
                       <Clock className="w-8 h-8 text-orange-600" />
                     )}
                   </div>
-                  <h4 className="font-medium mb-1">Community Service</h4>
+                  <h4 className="font-medium mb-1">Family Income</h4>
                   <p className="text-sm text-muted-foreground">
-                    {student.communityServiceHours}/20 hours
+                  5 LPA+ (Eligible)
                   </p>
                 </div>
               </div>
@@ -178,9 +178,9 @@ export default function StudentDashboard() {
                   <div className="flex items-start space-x-3">
                     <Info className="w-5 h-5 text-blue-600 mt-0.5" />
                     <div>
-                      <h4 className="font-medium text-blue-900 mb-1">Merit Scholarship Available</h4>
+                      <h4 className="font-medium text-blue-900 mb-1">Scholarship Available</h4>
                       <p className="text-sm text-blue-700">
-                        Complete {20 - student.communityServiceHours} more hours of community service to unlock a $2,500 merit scholarship for next semester.
+                        Increase your CGPA to unlock a 50,000 INR scholarship for next semester. You got this!
                       </p>
                     </div>
                   </div>

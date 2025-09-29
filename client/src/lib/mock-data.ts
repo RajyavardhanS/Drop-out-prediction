@@ -3,7 +3,7 @@ import { Student } from "@shared/schema";
 export const studentsData: Student[] = [
   {
     id: "2023001",
-    name: "John Smith",
+    name: "Rohan Mishra",
     email: "john.smith@university.edu",
     dropoutProbability: 87,
     riskLevel: "high",
@@ -25,7 +25,7 @@ export const studentsData: Student[] = [
   },
   {
     id: "2023045",
-    name: "Maria Johnson",
+    name: "Abhinandan Kumar",
     email: "maria.johnson@university.edu",
     dropoutProbability: 54,
     riskLevel: "medium",
@@ -47,7 +47,7 @@ export const studentsData: Student[] = [
   },
   {
     id: "2023089",
-    name: "Alex Lee",
+    name: "Vyomika Singh",
     email: "alex.lee@university.edu",
     dropoutProbability: 12,
     riskLevel: "low",

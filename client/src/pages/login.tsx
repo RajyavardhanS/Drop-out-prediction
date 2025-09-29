@@ -30,8 +30,8 @@ export default function Login() {
           <div className="w-16 h-16 bg-white rounded-2xl mx-auto mb-4 flex items-center justify-center shadow-lg">
             <BookOpen className="w-8 h-8 text-primary" />
           </div>
-          <h1 className="text-3xl font-bold text-white mb-2">EduSync</h1>
-          <p className="text-blue-100">Student Meeting & Analytics Platform</p>
+          <h1 className="text-3xl font-bold text-blue mb-2">VidyutX</h1>
+          <p className="text-black">AI-based drop-out prediction and counseling system</p>
         </div>
 
         {/* Login Form */}

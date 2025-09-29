@@ -30,7 +30,7 @@ export default function FacultyDashboard() {
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
               <BookOpen className="w-5 h-5 text-primary-foreground" />
             </div>
-            <span className="text-xl font-semibold">EduSync</span>
+            <span className="text-xl font-semibold">VidyutX</span>
           </div>
 
           <nav className="space-y-2">
