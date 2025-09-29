@@ -20,6 +20,10 @@
   --accent-foreground: hsl(220, 10%, 15%);
   --destructive: hsl(0, 84%, 60%);
   --destructive-foreground: hsl(0, 0%, 98%);
+  --success: hsl(142, 76%, 36%);
+  --success-foreground: hsl(0, 0%, 98%);
+  --warning: hsl(38, 92%, 50%);
+  --warning-foreground: hsl(0, 0%, 98%);
   --border: hsl(220, 13%, 91%);
   --input: hsl(220, 13%, 91%);
   --ring: hsl(221, 83%, 53%);
@@ -56,6 +60,10 @@
   --accent-foreground: hsl(220, 10%, 95%);
   --destructive: hsl(0, 84%, 60%);
   --destructive-foreground: hsl(0, 0%, 98%);
+  --success: hsl(142, 76%, 36%);
+  --success-foreground: hsl(0, 0%, 98%);
+  --warning: hsl(38, 92%, 50%);
+  --warning-foreground: hsl(0, 0%, 98%);
   --border: hsl(220, 15%, 20%);
   --input: hsl(220, 15%, 20%);
   --ring: hsl(221, 83%, 53%);
@@ -103,5 +111,26 @@
   .hover-lift:hover {
     transform: translateY(-2px);
     box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  }
+
+  .progress-success > [data-state="complete-within"],
+  .progress-success > [data-state="complete-loading"],
+  .progress-success > [data-state="loading"],
+  .progress-success > * {
+    background-color: hsl(var(--success)) !important;
+  }
+
+  .progress-warning > [data-state="complete-within"],
+  .progress-warning > [data-state="complete-loading"],
+  .progress-warning > [data-state="loading"],
+  .progress-warning > * {
+    background-color: hsl(var(--warning)) !important;
+  }
+
+  .progress-destructive > [data-state="complete-within"],
+  .progress-destructive > [data-state="complete-loading"],
+  .progress-destructive > [data-state="loading"],
+  .progress-destructive > * {
+    background-color: hsl(var(--destructive)) !important;
   }
 }

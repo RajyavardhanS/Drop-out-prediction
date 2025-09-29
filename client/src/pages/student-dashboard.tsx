@@ -86,11 +86,12 @@ export default function StudentDashboard() {
                       </div>
                       <Progress 
                         value={percentage} 
-                        className={`h-2 ${
-                          percentage >= 90 ? '[&>div]:bg-green-500' :
-                          percentage >= 80 ? '[&>div]:bg-yellow-500' :
-                          '[&>div]:bg-red-500'
-                        }`}
+                        variant={
+                          percentage >= 90 ? 'success' :
+                          percentage >= 80 ? 'warning' :
+                          'destructive'
+                        }
+                        className="h-2"
                       />
                     </div>
                   ))}
